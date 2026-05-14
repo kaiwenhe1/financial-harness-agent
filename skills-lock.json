@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "skills": {
+    "competitive-analysis": {
+      "source": "anthropics/financial-services-plugins",
+      "sourceType": "github",
+      "skillPath": "plugins/vertical-plugins/financial-analysis/skills/competitive-analysis/SKILL.md",
+      "computedHash": "8382466193d26a55e5dd5becbf49ef84ee9c014c9b661a05396f7d44ddfce7a6"
+    },
+    "earnings-analysis": {
+      "source": "anthropics/financial-services-plugins",
+      "sourceType": "github",
+      "skillPath": "plugins/vertical-plugins/equity-research/skills/earnings-analysis/SKILL.md",
+      "computedHash": "4870cd3deb93e4f0cb84b002b29741ac8a2616b0888cee011cb92a65f5cc2ab2"
+    },
+    "grill-me": {
+      "source": "naykel76/skills-and-guidelines",
+      "sourceType": "github",
+      "skillPath": "grill-me/SKILL.md",
+      "computedHash": "a67c3c03254a7bffec8dafb41e8b2d28cd3e78c3f2ce063f234f03200fa14d4a"
+    },
+    "sec-edgar-skill": {
+      "source": "eng0ai/eng0-template-skills",
+      "sourceType": "github",
+      "skillPath": "sec-edgar-skill/SKILL.md",
+      "computedHash": "7a4ac7f2a1cd83f7ad691f18a0f2d11bf8ebffc3e010a116be6311f3d169af38"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(gstack)",
+      "Skill(gstack:*)",
+      "WebFetch(domain:www.anthropic.com)",
+      "WebFetch(domain:claude.com)",
+      "WebFetch(domain:anthropic.ondemand.goldcast.io)",
+      "Read(//c/Users/KaiwenHe/.claude/skills/**)",
+      "Read(//c/Users/KaiwenHe/.agents/skills/**)",
+      "Bash(npx skills *)",
+      "Bash(rm -rf \"d:/KaiwenHe/financial-harness-agent/.agents/skills/grill-me\" \"d:/KaiwenHe/financial-harness-agent/.agents/skills/earnings-analysis\" \"d:/KaiwenHe/financial-harness-agent/.agents/skills/sec-edgar-skill\" \"d:/KaiwenHe/financial-harness-agent/.agents/skills/competitive-analysis\" && ls \"d:/KaiwenHe/financial-harness-agent/.agents/skills/\" 2>/dev/null || echo \"\\(empty\\)\")",
+      "Skill(claude-api)",
+      "Skill(claude-api:*)",
+      "Bash(python -c ' *)",
+      "Bash(where python3 *)",
+      "Bash(where py *)",
+      "Bash(where python.exe)",
+      "Bash(gh auth *)",
+      "PowerShell(gh auth *)",
+      "Bash(git -C D:/KaiwenHe/financial-harness-agent remote -v)",
+      "Bash(git -C D:/KaiwenHe/financial-harness-agent config user.name)",
+      "Bash(git -C D:/KaiwenHe/financial-harness-agent config user.email)"
+    ],
+    "additionalDirectories": [
+      "d:\\KaiwenHe\\financial-harness-agent\\.agents\\skills\\grill-me"
+    ]
+  }
+}
